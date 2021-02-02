@@ -32,6 +32,7 @@
 
 ## Bonus Features
   ### 'Buy' trading cards with the points earned
+  ### Rate concession stands and restaurants at visited ballparks
   ### Incorporate the other major sports (i.e. NBA, NFL, NHL, top level soccer leagues). Users would be able to favorite one team per sport
   ### Friend other fans
   ### Message other fans that you're friends with
